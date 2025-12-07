@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "types": [
+      "testplane",
+      "@testplane/testing-library"
+    ],
+    "jsx": "react-jsx"
+  }
+}

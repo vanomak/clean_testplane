@@ -1,0 +1,26 @@
+{
+  "name": "clean_testplane",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "testplane",
+    "test:gui": "testplane gui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@swc/core": "^1.15.3",
+    "@testing-library/react": "^16.3.0",
+    "@testplane/testing-library": "^1.0.2",
+    "@vitejs/plugin-react": "^5.1.1",
+    "html-reporter": "^11.7.0",
+    "testplane": "^8.37.1",
+    "vite": "^7.2.6"
+  },
+  "dependencies": {
+    "react": "^19.2.1",
+    "typescript": "^5.9.3"
+  }
+}
